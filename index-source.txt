@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="images/profile.jpg" />
+    <title>Lessage Laser Spa — Laser, Skin &amp; Body · Sunnyside, Queens NY</title>
+    <meta name="description" content="Lessage Laser Spa in Sunnyside, Queens: laser hair removal, facials, carbon peel, tattoo removal, CO2 laser and body contouring. Book on WhatsApp." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Lessage Laser Spa — home">
+          <img src="images/profile.jpg" alt="Lessage Laser Spa logo" />
+          <span>
+            <span class="name">Lessage</span><br />
+            <span class="sub">Laser Spa · Queens</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#deal">The Deal</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit</a>
+          <a class="btn small" href="https://wa.me/17186647776" target="_blank" rel="noopener">Book Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="wrap">
+          <span class="where">Sunnyside · Queens · New York</span>
+          <h1>Luxury laser &amp; skin care, <em>without the Manhattan markup</em></h1>
+          <p class="lede">Laser hair removal, facials and advanced skin treatments — booked in under a minute on WhatsApp.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://wa.me/17186647776" target="_blank" rel="noopener">Book on WhatsApp</a>
+            <a class="btn ghost" href="#services">See treatments</a>
+          </div>
+          <div class="chips">
+            <span class="chip"><strong>10+ years</strong>&nbsp;transforming skin</span>
+            <span class="chip"><strong>75K+</strong>&nbsp;followers on Instagram</span>
+            <span class="chip">English / Español</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="block" id="services" style="padding-top: 20px;">
+        <div class="wrap">
+          <div class="sec-head center">
+            <div class="kick">Treatments</div>
+            <h2>What we do</h2>
+            <p>Every plan starts with an assessment, so the treatment fits your skin — not the other way around.</p>
+          </div>
+          <div class="services">
+            <article class="svc">
+              <div class="num">No. 1</div>
+              <h3>Laser Hair Removal</h3>
+              <p>Long-lasting hair reduction with fewer ingrown hairs — and no more daily shaving or waxing appointments.</p>
+            </article>
+            <article class="svc">
+              <div class="num">No. 2</div>
+              <h3>Facials</h3>
+              <p>Custom facials matched to your skin: deep hydration and a radiant, luminous finish, prepped for any occasion.</p>
+            </article>
+            <article class="svc">
+              <div class="num">No. 3</div>
+              <h3>Carbon Peel</h3>
+              <p>The Hollywood laser peel celebrities swear by — a brighter, fresher look with no pain and no downtime.</p>
+            </article>
+            <article class="svc">
+              <div class="num">No. 4</div>
+              <h3>Tattoo Removal</h3>
+              <p>Laser breaks ink into microparticles your body clears naturally — fade an old tattoo, or prep the skin for a cover-up.</p>
+            </article>
+            <article class="svc">
+              <div class="num">No. 5</div>
+              <h3>CO2 Laser</h3>
+              <p>For stretch marks and scars: improves the look and texture of the skin, planned case by case.</p>
+            </article>
+            <article class="svc">
+              <div class="num">No. 6</div>
+              <h3>Body Contouring</h3>
+              <p>Not weight loss — something better. Shapes the stubborn areas that diet and the gym leave behind.</p>
+            </article>
+          </div>
+          <p class="svc-note">Also on the menu: acne-mark and pigmentation programs, intimate brightening, and lip hydration — message us for the full list.</p>
+        </div>
+      </section>
+
+      <!-- GROUPON DEAL -->
+      <section class="block deal" id="deal">
+        <div class="wrap grid">
+          <div>
+            <div class="kick">New-client deal</div>
+            <h2>A full year of smooth skin, <em>for less</em></h2>
+            <p>Our Groupon offer makes starting easy: unlimited laser hair removal for 12 months, on the area — or areas — you choose. Pick your plan, then book your sessions with us directly.</p>
+          </div>
+          <div class="card">
+            <div class="big">94% off</div>
+            <div class="small">up to — on unlimited laser plans, only on Groupon</div>
+            <a class="btn light" href="https://www.groupon.com/deals/laser-club" target="_blank" rel="noopener">See the Groupon deal</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="block" id="gallery">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="kick">Inside Lessage</div>
+            <h2>Real treatments, real skin</h2>
+            <p>Straight from our treatment rooms — the same work we post every week on Instagram.</p>
+          </div>
+          <div class="gallery">
+            <figure>
+              <img src="images/treatment-facial.jpg" alt="Client receiving a facial treatment at Lessage Laser Spa" />
+              <figcaption>Facials</figcaption>
+            </figure>
+            <figure>
+              <img src="images/treatment-laser.jpg" alt="Laser hair removal treatment at Lessage Laser Spa" />
+              <figcaption>Laser hair removal</figcaption>
+            </figure>
+            <figure>
+              <img src="images/treatment-body.jpg" alt="Body contouring treatment at Lessage Laser Spa" />
+              <figcaption>Body contouring</figcaption>
+            </figure>
+            <figure>
+              <img src="images/treatment-tattoo.jpg" alt="Laser tattoo removal at Lessage Laser Spa" />
+              <figcaption>Tattoo removal</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="block about-band">
+        <div class="wrap about-grid">
+          <div class="photo">
+            <img src="images/profile.jpg" alt="Lessage Laser Spa" />
+          </div>
+          <div>
+            <div class="kick">The Lessage approach</div>
+            <h2>Every skin is different. Your treatment should be too.</h2>
+            <p>Lessage pairs advanced laser technology with personal, unhurried care for skin, body and intimate treatments. Tell us what you want to change — we'll build the plan around your skin.</p>
+            <p><a href="https://wa.me/17186647776" target="_blank" rel="noopener" style="font-weight: 600;">Start with a WhatsApp message →</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISIT -->
+      <section class="block" id="visit" style="padding-top: 20px;">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="kick">Visit us</div>
+            <h2>In the heart of Sunnyside</h2>
+          </div>
+          <div class="visit-grid">
+            <div class="visit-card">
+              <h3>Find us</h3>
+              <p>39-31 47th Ave<br />Sunnyside, NY 11104<br /><a href="https://www.google.com/maps/search/?api=1&amp;query=Lessage+Laser+Spa+39-31+47th+Ave+Sunnyside+NY+11104" target="_blank" rel="noopener">Get directions →</a></p>
+            </div>
+            <div class="visit-card">
+              <h3>Hours</h3>
+              <p>Monday – Friday · 10 AM – 7 PM<br />Saturday · 9 AM – 6 PM</p>
+            </div>
+            <div class="visit-card">
+              <h3>Book or ask</h3>
+              <p><a href="tel:+17186647776">(718) 664-7776</a><br /><a href="mailto:info@lessagelaserspa.com">info@lessagelaserspa.com</a><br />Fastest reply: WhatsApp, any time.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <section class="final">
+        <div class="wrap">
+          <h2>Your skin is calling</h2>
+          <p>Message us on WhatsApp and we'll help you pick the right treatment and a time that works.</p>
+          <a class="btn light" href="https://wa.me/17186647776" target="_blank" rel="noopener" style="font-size: 18px; padding: 15px 30px;">Book on WhatsApp</a>
+          <div class="links">
+            Follow the results: <a href="https://www.instagram.com/lessagelaserspa" target="_blank" rel="noopener">@lessagelaserspa on Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <span class="f-brand">Lessage Laser Spa</span>
+        <span class="f-meta"><a href="https://www.instagram.com/lessagelaserspa" target="_blank" rel="noopener">Instagram</a> · <a href="https://linktr.ee/lessagelaserspa" target="_blank" rel="noopener">Linktree</a></span>
+        <span class="f-meta">Demo website concept built by J&amp;O Studio</span>
+      </div>
+    </footer>
+
+    <div class="bookbar">
+      <a class="btn" href="https://wa.me/17186647776" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </body>
+</html>
